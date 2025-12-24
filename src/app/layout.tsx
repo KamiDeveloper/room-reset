@@ -18,6 +18,22 @@ const syncopate = Syncopate({
 export const metadata: Metadata = {
   title: "ROOM_RESET // ELITE EDITION",
   description: "Framework de Ordenamiento 5S / v.2.0",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "ROOM_RESET",
+  },
+  formatDetection: {
+    telephone: false,
+  },
+};
+
+export const viewport = {
+  themeColor: "#0a0a0a",
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+  userScalable: false,
 };
 
 export default function RootLayout({

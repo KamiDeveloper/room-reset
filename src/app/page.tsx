@@ -6,6 +6,7 @@ import Header from '@/components/Header'
 import PhaseSection from '@/components/PhaseSection'
 import AchievementOverlay from '@/components/AchievementOverlay'
 import CustomCursor from '@/components/CustomCursor'
+import FullscreenToggle from '@/components/FullscreenToggle'
 import { Info } from 'lucide-react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
@@ -98,8 +99,9 @@ export default function Home() {
   }))
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-6 py-20 select-none cursor-none bg-bg">
+    <main className="min-h-screen flex flex-col items-center px-6 py-20 select-none cursor-none bg-[#0a0a0a]">
       <CustomCursor />
+      <FullscreenToggle />
       <div className="noise" />
       
       <AchievementOverlay 
